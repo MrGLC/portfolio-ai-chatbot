@@ -1,0 +1,821 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "consulting": "Consultoría",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú"
+  },
+  "hero": {
+    "title": "Consultoría en IA",
+    "subtitle": "Excelencia",
+    "luxurySubtitle": "Lujo Redefinido",
+    "modernRoyalty": "Realeza Moderna",
+    "description": "Transforma tu negocio con soluciones de inteligencia artificial de vanguardia",
+    "cta": {
+      "primary": "Comenzar",
+      "secondary": "Saber Más",
+      "getInTouch": "Contáctanos"
+    }
+  },
+  "home": {
+    "scrollHint": "Desplázate para explorar",
+    "hero": {
+      "luxurySubtitle": "Soluciones de IA de Lujo Redefinidas",
+      "modernTitle": "IA que se gana su lugar en tu negocio",
+      "description": "Partimos del potencial en bruto y lo tallamos en una ventaja — modelos hechos para tus datos, tus reglas, tus resultados.",
+      "viewPortfolio": "Ver Portafolio",
+      "getInTouch": "Contáctanos"
+    },
+    "services": {
+      "subtitle": "Lo Que Ofrecemos",
+      "title": "Servicios Reales",
+      "learnMore": "Saber Más",
+      "strategy": {
+        "title": "Estrategia de IA",
+        "description": "Creando estrategias integrales de IA que se alinean con tus objetivos empresariales e impulsan ventaja competitiva."
+      },
+      "brandStrategy": {
+        "title": "Estrategia de Marca",
+        "description": "Creando narrativas de marca convincentes que resuenan con tu audiencia y establecen dominio en el mercado."
+      },
+      "webDesign": {
+        "title": "Diseño Web",
+        "description": "Creando experiencias digitales impresionantes que cautivan a los visitantes y los convierten en clientes leales."
+      },
+      "uiux": {
+        "title": "Diseño UI/UX",
+        "description": "Diseñando interfaces intuitivas que deleitan a los usuarios e impulsan el compromiso a través de interacciones pensadas."
+      },
+      "uiuxDesign": {
+        "title": "Diseño UI/UX",
+        "description": "Diseñando interfaces intuitivas que deleitan a los usuarios e impulsan el compromiso a través de interacciones pensadas."
+      },
+      "marketing": {
+        "title": "Marketing Digital",
+        "description": "Amplificando la voz de tu marca a través de canales digitales para alcanzar y comprometer a tu audiencia objetivo."
+      },
+      "digitalMarketing": {
+        "title": "Marketing Digital",
+        "description": "Amplificando la voz de tu marca a través de canales digitales para alcanzar y comprometer a tu audiencia objetivo."
+      },
+      "consulting": {
+        "title": "Consultoría",
+        "description": "Brindando perspectivas estratégicas y orientación experta para transformar tu visión empresarial en realidad."
+      },
+      "development": {
+        "title": "Desarrollo",
+        "description": "Construyendo soluciones robustas y escalables que potencian tu presencia digital con tecnología de vanguardia."
+      }
+    },
+    "portfolio": {
+      "subtitle": "Sistemas en producción y mejoras medibles — trabajo que sigue rindiendo.",
+      "title": "Resultados que puedes medir",
+      "viewAll": "Ver Todos los Proyectos"
+    },
+    "proof": {
+      "heroStats": [
+        {
+          "figure": "3+",
+          "caption": "años de IA en producción"
+        },
+        {
+          "figure": "5",
+          "caption": "roles de IA — fintech, salud, datos"
+        },
+        {
+          "figure": "100+",
+          "caption": "usuarios concurrentes en producción"
+        },
+        {
+          "figure": "250K+",
+          "caption": "contribuidores/mes atendidos"
+        },
+        {
+          "figure": "9.01",
+          "caption": "promedio — Ingeniería Biomédica"
+        }
+      ],
+      "modelLines": [
+        "Primero Trader — fine-tuning de transformers en SageMaker, reentrenamiento por drift, ecosistema MCP en vivo.",
+        "Appen — entrevistador de voz de dos agentes (AWS Strands + Bedrock), scorecards con RAG."
+      ],
+      "projects": [
+        {
+          "name": "Primero Trader",
+          "line": "\"TradingView de MCPs\" — inteligencia de mercado en tiempo real",
+          "stats": [
+            "Monolito → microservicios event-driven",
+            "Redis → Valkey, sin downtime",
+            "~60% cache hit · 300+ campos/ticker"
+          ]
+        },
+        {
+          "name": "Appen",
+          "line": "IA que entrevista a la fuerza laboral global",
+          "stats": [
+            "250K+ contribuidores/mes",
+            "Voz de dos agentes (Strands + Bedrock)",
+            "P99 < 500ms (designed for)"
+          ]
+        },
+        {
+          "name": "Clinical CV",
+          "line": "Detección de hemorragias en imagen médica",
+          "stats": [
+            "87% precisión / 83% recall",
+            "10,000+ imágenes médicas",
+            "Publicación Springer"
+          ]
+        },
+        {
+          "name": "Interaction AI",
+          "line": "Intención multimodal en el edge",
+          "stats": [
+            "78% accuracy",
+            "YOLOv5 + speech-to-text",
+            "Desplegado en Raspberry Pi"
+          ]
+        }
+      ],
+      "synthesis": "Del cuerpo humano a los mercados financieros — el mismo cerebro de sistemas.",
+      "domains": [
+        "Finanzas",
+        "Salud",
+        "Evaluación de fuerza laboral",
+        "Voice AI",
+        "Computer Vision",
+        "Edge"
+      ]
+    },
+    "cta": {
+      "title": "Construyamos tu ventaja",
+      "description": "La piedra en bruto, tallada y engastada — tu negocio, transformado. Cuéntame qué estás construyendo.",
+      "secondary": "Conocer más sobre mí",
+      "button": "Comienza tu Proyecto"
+    },
+    "jewel": {
+      "hint": "Arrástrame · toca para transformar",
+      "labels": {
+        "rawStone": "Piedra en bruto",
+        "theModel": "El modelo",
+        "theMetrics": "Las métricas",
+        "transformed": "Transformado"
+      }
+    },
+    "chatbot": {
+      "title": "ASISTENTE IA",
+      "heading": "Un modelo que piensa como tu negocio",
+      "description": "Entrenado con tus datos, tus reglas, tus casos límite — no una API genérica.",
+      "chatTitle": "Chatea con Luis IA",
+      "poweredBy": "Impulsado por La Realeza AI",
+      "responseTime": "Tiempo de respuesta promedio: 2s",
+      "placeholder": "Pregúntame sobre el trabajo de Luis...",
+      "welcomeMessage": "¡Hola! 👋 Soy el asistente de IA de Luis. Puedo contarte sobre su experiencia, proyectos, habilidades y cómo puede ayudarte con tu próximo proyecto. ¿Qué te gustaría saber?",
+      "popularQuestions": "Preguntas populares:",
+      "sampleQuestions": {
+        "skills": "¿Cuáles son las principales habilidades de Luis?",
+        "projects": "Muéstrame proyectos recientes",
+        "experience": "¿Experiencia con IA/ML?",
+        "availability": "¿Disponible para freelance?"
+      },
+      "enterToSend": "Presiona Enter para enviar",
+      "readyToHelp": "Listo para ayudar",
+      "assistantName": "Asistente IA de Luis",
+      "demoBadge": "Demo",
+      "demoNotice": "Modo demo — respuestas predefinidas. El asistente real llega pronto.",
+      "errorFallback": "Lo siento, no pude procesar tu solicitud.",
+      "errorGeneric": "Lo siento, algo salió mal. Inténtalo de nuevo.",
+      "send": "Enviar mensaje",
+      "typing": "El asistente está escribiendo",
+      "cannedAnswers": {
+        "skills": "Luis es Ingeniero Biomédico trabajando en IA: modelos de machine learning para finanzas, sistemas de entrevistas con IA, visión por computadora e infraestructura LLM self-hosted. Stack: Python, PyTorch, FastAPI, React, Docker.",
+        "projects": "Destacados: modelos de trading con IA para finanzas, un sistema de entrevistas con IA para una empresa de préstamos laborales, visión por computadora biomédica y un homelab de IA self-hosted (hub de mensajería, asistente personal, RAG sobre sus notas). ¡Pregunta por cualquiera!",
+        "experience": "Luis combina ingeniería biomédica con IA en producción — actualmente construye IA para finanzas en Primero Trader y sistemas de entrevistas con IA. También administra un laboratorio de IA self-hosted completo.",
+        "availability": "Luis acepta proyectos de consultoría en IA/ML — desarrollo de modelos, integraciones LLM y productos end-to-end. Usa la página de Contacto y te responderá rápido."
+      }
+    }
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "subtitle": "Consultor y Desarrollador de IA",
+    "intro": "Apasionado por aprovechar la inteligencia artificial para resolver desafíos empresariales complejos",
+    "hero": {
+      "role": "INGENIERO DE MACHINE LEARNING",
+      "name": "Luis Alberto Gomez Celaya",
+      "description": "Construyendo soluciones inteligentes que entregan valor empresarial real a través de ingeniería ML moderna y desarrollo rápido de MVP",
+      "badges": {
+        "location": "Basado en México",
+        "english": "Inglés Nivel C1"
+      },
+      "getInTouch": "Contáctame",
+      "viewProjects": "Ver Proyectos"
+    },
+    "bio": {
+      "title": "Sobre Mí",
+      "paragraphs": [
+        "Soy un Ingeniero de Machine Learning con 3 años de experiencia construyendo sistemas inteligentes que resuelven problemas del mundo real. Con experiencia en Ingeniería Biomédica y experiencia práctica en empresas como ScaleAI y SoldaAI, me especializo en transformar conceptos complejos de ML en soluciones listas para producción.",
+        "Mi experiencia abarca desde el desarrollo de sistemas ML hospitalarios hasta la creación de aplicaciones NLP de vanguardia con frameworks modernos. He publicado investigaciones en el campo y tengo un historial comprobado de entregar MVPs en solo 2 semanas por $2-3k, haciendo la IA avanzada accesible para empresas de todos los tamaños.",
+        "Lo que me distingue es mi compromiso con la entrega rápida sin comprometer la calidad. Creo en ser altamente receptivo y estar disponible durante todo el ciclo de vida del proyecto, asegurando una comunicación clara y resultados excepcionales."
+      ]
+    },
+    "contact": {
+      "title": "Conectemos",
+      "email": {
+        "label": "Correo",
+        "value": "ingbmluisgomez@gmail.com"
+      },
+      "phone": {
+        "label": "Teléfono",
+        "value": "+52 614 344 7013"
+      },
+      "linkedin": {
+        "label": "LinkedIn",
+        "value": "/in/gomezgg/"
+      },
+      "github": {
+        "label": "GitHub",
+        "value": "/MrGLC"
+      },
+      "website": {
+        "label": "Sitio Web",
+        "value": "la-realeza.com"
+      }
+    },
+    "technicalExpertise": {
+      "title": "Experiencia Técnica",
+      "categories": {
+        "machineLearning": {
+          "title": "Machine Learning",
+          "skills": [
+            "Modelos ML Tradicionales",
+            "Scikit-learn",
+            "XGBoost",
+            "Ingeniería de Características",
+            "Optimización de Modelos"
+          ]
+        },
+        "nlpAiAgents": {
+          "title": "PLN y Agentes de IA",
+          "skills": [
+            "LangChain",
+            "LangGraph",
+            "Pydantic",
+            "Integración GPT",
+            "Sistemas RAG"
+          ]
+        },
+        "orchestrationDeployment": {
+          "title": "Orquestación y Despliegue",
+          "skills": [
+            "Docker",
+            "FastAPI",
+            "Flask",
+            "APIs REST",
+            "Despliegue en la Nube"
+          ]
+        },
+        "frontendDevelopment": {
+          "title": "Desarrollo Frontend",
+          "skills": [
+            "React",
+            "TypeScript",
+            "Flutter",
+            "Diseño Responsivo",
+            "UI/UX"
+          ]
+        }
+      }
+    },
+    "valueProposition": {
+      "title": "Por Qué Trabajar Conmigo",
+      "subtitle": "Entrego soluciones ML de alta calidad con velocidad y valor inigualables",
+      "items": {
+        "fastDelivery": {
+          "title": "Entrega Rápida",
+          "description": "MVPs de 2 semanas desde el concepto hasta el despliegue"
+        },
+        "costEffective": {
+          "title": "Costo-Efectivo",
+          "description": "MVPs completos por inversión de $2-3k"
+        },
+        "responsive": {
+          "title": "Receptivo",
+          "description": "Disponible y comunicativo durante los proyectos"
+        },
+        "timeEfficient": {
+          "title": "Eficiente en Tiempo",
+          "description": "Entrega rápida sin comprometer la calidad"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para Construir tu MVP?",
+      "description": "Transformemos tus ideas en soluciones ML listas para producción. Obtén un MVP completamente funcional en solo 2 semanas por $2-3k.",
+      "startProject": "Inicia tu Proyecto",
+      "connectLinkedIn": "Conecta en LinkedIn"
+    },
+    "experience": {
+      "title": "Experiencia",
+      "years": "Años de Experiencia",
+      "description": "Especializado en implementación de IA, aprendizaje automático y transformación empresarial"
+    },
+    "skills": {
+      "title": "Habilidades y Experiencia",
+      "ai": "IA y Aprendizaje Automático",
+      "nlp": "Procesamiento de Lenguaje Natural",
+      "cv": "Visión por Computadora",
+      "data": "Ciencia de Datos",
+      "cloud": "Arquitectura en la Nube",
+      "strategy": "Estrategia de IA"
+    },
+    "approach": {
+      "title": "Mi Enfoque",
+      "analyze": {
+        "title": "Analizar",
+        "description": "Comprender tus desafíos empresariales únicos"
+      },
+      "design": {
+        "title": "Diseñar",
+        "description": "Crear soluciones de IA personalizadas"
+      },
+      "implement": {
+        "title": "Implementar",
+        "description": "Desplegar tecnología de vanguardia"
+      },
+      "optimize": {
+        "title": "Optimizar",
+        "description": "Mejora continua y escalamiento"
+      }
+    },
+    "stats": {
+      "experience": {
+        "value": "3",
+        "label": "años en ML"
+      },
+      "mvp": {
+        "value": "2",
+        "label": "semanas a un MVP"
+      },
+      "cost": {
+        "value": "$2–3k",
+        "label": "costo de un MVP"
+      }
+    }
+  },
+  "consulting": {
+    "hero": {
+      "title": "Servicios de Consultoría en IA",
+      "description": "Transforma tu negocio con soluciones de IA de vanguardia. Desde la estrategia hasta la implementación, entregamos resultados medibles rápidamente.",
+      "getStartedButton": "Comienza Hoy",
+      "viewPricingButton": "Ver Precios",
+      "kicker": "Consultoría"
+    },
+    "servicesSection": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Soluciones integrales de IA adaptadas a las necesidades de tu negocio"
+    },
+    "services": {
+      "aiStrategy": {
+        "title": "Consultoría de Estrategia de IA",
+        "description": "Ayudamos a las empresas a integrar la IA de manera efectiva en sus operaciones",
+        "features": {
+          "readiness": "Evaluación de preparación para IA",
+          "roadmap": "Desarrollo de hoja de ruta estratégica",
+          "roi": "Análisis y proyecciones de ROI",
+          "techStack": "Recomendaciones de stack tecnológico",
+          "riskMitigation": "Planificación de mitigación de riesgos"
+        }
+      },
+      "mlDevelopment": {
+        "title": "Desarrollo de Modelos ML Personalizados",
+        "description": "Construimos soluciones a medida específicas para tus necesidades empresariales",
+        "features": {
+          "algorithm": "Desarrollo de algoritmos personalizados",
+          "training": "Entrenamiento y optimización de modelos",
+          "benchmarking": "Evaluación comparativa de rendimiento",
+          "integration": "Integración con sistemas existentes",
+          "maintenance": "Mantenimiento continuo de modelos"
+        }
+      },
+      "computerVision": {
+        "title": "Soluciones de Visión por Computadora",
+        "description": "Análisis avanzado de imágenes y videos para aplicaciones del mundo real",
+        "features": {
+          "detection": "Detección y seguimiento de objetos",
+          "classification": "Clasificación de imágenes",
+          "ocr": "OCR y procesamiento de documentos",
+          "videoAnalytics": "Análisis de video",
+          "qualityInspection": "Sistemas de inspección de calidad"
+        }
+      },
+      "nlp": {
+        "title": "Implementación de PLN",
+        "description": "Soluciones de lenguaje impulsadas por LangChain, LangGraph y Pydantic",
+        "features": {
+          "chatbot": "Desarrollo de chatbots",
+          "documentUnderstanding": "Comprensión de documentos",
+          "sentiment": "Análisis de sentimientos",
+          "translation": "Traducción de idiomas",
+          "textGeneration": "Generación y resumen de texto"
+        }
+      },
+      "dataAnalysis": {
+        "title": "Análisis de Datos e Insights",
+        "description": "Extrae valor accionable de tus datos",
+        "features": {
+          "predictive": "Análisis predictivo",
+          "dashboards": "Dashboards de inteligencia empresarial",
+          "pipeline": "Desarrollo de pipelines de datos",
+          "statistical": "Modelado estadístico",
+          "realtime": "Análisis en tiempo real"
+        }
+      },
+      "training": {
+        "title": "Capacitación y Talleres",
+        "description": "Mejora las habilidades de tu equipo con capacitación práctica en IA",
+        "features": {
+          "curriculum": "Desarrollo de currículum personalizado",
+          "workshops": "Talleres prácticos de programación",
+          "literacy": "Programas de alfabetización en IA",
+          "toolSpecific": "Capacitación específica en herramientas",
+          "bestPractices": "Seminarios de mejores prácticas"
+        }
+      },
+      "mcp": {
+        "title": "Desarrollo MCP",
+        "description": "Haz que tu empresa sea compatible con IA mediante el Protocolo de Contexto de Modelo",
+        "features": {
+          "integration": "Integración con ChatGPT/Claude",
+          "serverDev": "Desarrollo de servidor MCP personalizado",
+          "apiWrapper": "Creación de wrapper de API",
+          "security": "Implementación de seguridad",
+          "documentation": "Documentación y capacitación"
+        }
+      },
+      "platformDev": {
+        "title": "Desarrollo de Plataforma Completa",
+        "description": "Construir desde cero con IA en mente",
+        "features": {
+          "architecture": "Diseño de arquitectura IA-first",
+          "fullstack": "Desarrollo full-stack",
+          "cloud": "Configuración de infraestructura en la nube",
+          "devops": "DevOps y MLOps",
+          "deployment": "Despliegue escalable"
+        }
+      }
+    },
+    "process": {
+      "title": "Nuestro Proceso Optimizado",
+      "subtitle": "De la idea a la implementación en semanas, no meses",
+      "steps": {
+        "discovery": {
+          "step": "Paso 1",
+          "title": "Llamada de Descubrimiento",
+          "description": "Entender tus necesidades a través de una consulta pagada",
+          "duration": "1 hora"
+        },
+        "mvp": {
+          "step": "Paso 2",
+          "title": "Desarrollo de MVP",
+          "description": "Prototipo rápido de 2 semanas para validar tu idea",
+          "duration": "2 semanas"
+        },
+        "deployment": {
+          "step": "Paso 3",
+          "title": "Despliegue y Soporte",
+          "description": "Implementación y desarrollo continuo",
+          "duration": "Continuo"
+        }
+      }
+    },
+    "pricing": {
+      "title": "Precios Transparentes",
+      "subtitle": "Opciones flexibles diseñadas para adaptarse a tu presupuesto y cronograma",
+      "customQuote": {
+        "title": "Cotización Personalizada",
+        "subtitle": "Todos los servicios son personalizables según tus necesidades",
+        "mvpTitle": "Desarrollo de MVP",
+        "mvpPrice": "$2,000 - $3,000",
+        "mvpDescription": "Prototipo rápido de 2 semanas con documentación completa y soporte de despliegue",
+        "features": {
+          "turnaround": "Entrega rápida - Comienza inmediatamente",
+          "costEffective": "Soluciones rentables",
+          "flexiblePayment": "Términos de pago flexibles",
+          "satisfaction": "Satisfacción garantizada"
+        },
+        "button": "Obtén tu Cotización Personalizada"
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para Transformar tu Negocio con IA?",
+      "description": "Disponible para inicio inmediato. Construyamos algo increíble juntos.",
+      "scheduleButton": "Agendar Llamada de Descubrimiento",
+      "contactButton": "Contactar Ahora",
+      "consultationNote": "Primera consulta: $150/hora - Se aplica al costo del proyecto si procedemos"
+    }
+  },
+  "projects": {
+    "hero": {
+      "title": "Portafolio de Soluciones de IA Reales",
+      "description": "Sistemas de IA en producción que he diseñado y enviado — desde una plataforma financiera multi-agente y pipelines de entrevistas por voz hasta infraestructura auto-hospedada e investigación publicada en imagen médica.",
+      "kicker": "Portafolio"
+    },
+    "filters": {
+      "all": "Todos",
+      "llmAgents": "LLM y Agentes",
+      "computerVision": "Visión Computacional",
+      "infrastructure": "Infraestructura"
+    },
+    "projectList": {
+      "primeroTrader": {
+        "title": "Primero Trader — Plataforma de Análisis Financiero con IA",
+        "description": "Plataforma multi-agente orientada a eventos — el \"TradingView de los MCPs\" — sirviendo a 100+ usuarios concurrentes con análisis en tiempo real.",
+        "fullDescription": "Como ingeniero líder diseñé la migración de un monolito Flask a microservicios orientados a eventos (FastAPI, WebSocket, Valkey pub/sub) y su ecosistema MCP: descubrimiento dinámico de herramientas, ruteo y agregación de resultados entre proveedores de datos financieros, con runtimes MCP aislados por usuario. Incluye un modelo de sentimiento de noticias fine-tuneado desplegado en SageMaker con reentrenamiento por drift, y una pipeline CI/CD con builds por detección de cambios y un reconciliador de deploys pull-based.",
+        "technologies": {
+          "mcp": "Model Context Protocol",
+          "eventDriven": "Microservicios Orientados a Eventos",
+          "finetuning": "Modelos de Sentimiento Fine-Tuneados"
+        }
+      },
+      "voiceInterview": {
+        "title": "Pipeline de Entrevistas por Voz con LLMs",
+        "description": "Agente de voz con RAG que entrevista y califica contribuidores en una plataforma con 250K+ usuarios mensuales.",
+        "fullDescription": "Pipeline orquestada por LLMs sobre AWS Bedrock: RAG sobre una Knowledge Base (OpenSearch Serverless) trae el historial del contribuidor y una taxonomía de habilidades, genera un prompt de entrevista a la medida, conduce una entrevista de voz en tiempo real (OpenAI Realtime API sobre WebRTC) y califica la transcripción en un scorecard estructurado — nivel de idioma (A1–C2), habilidades y red flags. Los prompts de producción se seleccionan con evaluaciones A/B ciegas y cada agente está instrumentado con OpenTelemetry.",
+        "technologies": {
+          "rag": "RAG",
+          "voice": "Voz en Tiempo Real (WebRTC)",
+          "evals": "Evals de LLM y A/B Testing"
+        }
+      },
+      "sputnik": {
+        "title": "Sputnik — Plataforma de IA Auto-Hospedada",
+        "description": "Homelab 24/7 como infraestructura declarativa: 25+ servicios, observabilidad completa y un orquestador on-demand propio en 16 GB.",
+        "fullDescription": "Plataforma personal grado producción manejada como código (NixOS): 25+ servicios Docker detrás de un reverse proxy Caddy con CA interna, red privada Tailscale y DNS recursivo. Ingeniería de confiabilidad de punta a punta — alertas push con Prometheus/Grafana/Alertmanager, monitoreo SMART de discos, watchdogs de systemd, backups versionados con restic — más un orquestador propio en FastAPI que duerme y despierta stacks de contenedores bajo demanda para caber en 16 GB de RAM. También hospeda inferencia local de LLMs y servidores MCP.",
+        "technologies": {
+          "iac": "IaC Declarativa (NixOS)",
+          "observability": "Observabilidad y Alertas",
+          "orchestration": "Orquestación de Servicios On-Demand"
+        }
+      },
+      "tonyAssistant": {
+        "title": "Tony — Asistente Personal de IA sobre Obsidian",
+        "description": "Un asistente con memoria real: búsqueda semántica sobre un vault de Obsidian de años, expuesta a LLMs vía MCP.",
+        "fullDescription": "Stack auto-hospedado que convierte un vault personal de Obsidian en una base de conocimiento consultable: una pipeline de indexado embebe las notas en ChromaDB con embeddings multilingües, un servidor MCP expone búsqueda semántica y recuperación de notas a cualquier cliente LLM, y el asistente lo usa para responder con contexto anclado en años de notas personales — corriendo totalmente local en mi propio servidor.",
+        "technologies": {
+          "rag": "RAG Personal",
+          "vector": "Búsqueda Vectorial (ChromaDB)",
+          "mcp": "Servidor MCP"
+        }
+      },
+      "hemorrhageCnn": {
+        "title": "CNN de Detección de Hemorragias — Investigación Publicada",
+        "description": "Asistente diagnóstico con deep learning para imagen médica — 87% precisión / 83% recall — con publicación arbitrada en Springer.",
+        "fullDescription": "Red convolucional basada en ResNet entrenada con 10,000+ imágenes médicas aumentadas para detectar hemorragias como herramienta diagnóstica asistiva, desarrollada con el Hospital \"Los Ángeles\" de Chihuahua y cumpliendo el estándar clínico del equipo médico. La línea de investigación sobre clasificación de enfermedades torácicas se publicó como capítulo de libro en Springer (Gómez-Celaya et al., 2023).",
+        "technologies": {
+          "cnn": "Redes Neuronales Convolucionales",
+          "medicalImaging": "Imagen Médica",
+          "research": "Investigación Arbitrada"
+        }
+      },
+      "codexFusion": {
+        "title": "codex-fusion — Servidor MCP Multi-Modelo",
+        "description": "Un servidor MCP que deja a un agente de IA consultar a otro — fusionando Claude y GPT en un flujo de segunda opinión.",
+        "fullDescription": "Servidor MCP ligero en Python (FastMCP) que invoca el Codex CLI en un sandbox de solo lectura para que un agente Claude pida un diagnóstico independiente de GPT sobre el mismo código — los desacuerdos salen a la luz explícitamente en vez de promediarse. Ciclo de vida de subprocesos endurecido (process groups, kill-trees por timeout, pipes seguros para stdio) y desarrollado con TDD sobre un CLI stub.",
+        "technologies": {
+          "mcp": "Servidor MCP",
+          "multiModel": "Orquestación Multi-Modelo",
+          "tdd": "Desarrollo Guiado por Tests"
+        }
+      }
+    },
+    "techStack": {
+      "more": "+{{count}} más"
+    },
+    "buttons": {
+      "viewDetails": "Ver Detalles",
+      "requestCaseStudy": "Solicitar Caso de Estudio",
+      "viewDemo": "Ver Demo",
+      "viewPaper": "Leer el Paper"
+    },
+    "modal": {
+      "keyTechnologies": "Tecnologías Clave",
+      "technicalStack": "Stack Técnico"
+    },
+    "cta": {
+      "title": "¿Listo para Transformar tu Negocio?",
+      "description": "Exploremos cómo estas metodologías de IA probadas pueden adaptarse para resolver tus desafíos únicos y generar resultados excepcionales.",
+      "scheduleConsultation": "Agendar Consulta",
+      "downloadPortfolio": "Descargar Portafolio"
+    },
+    "title": "Proyectos Destacados",
+    "subtitle": "Soluciones de IA del mundo real entregadas",
+    "viewDetails": "Ver Detalles",
+    "technologies": "Tecnologías",
+    "category": {
+      "all": "Todos los Proyectos",
+      "nlp": "PLN",
+      "cv": "Visión por Computadora",
+      "ml": "Aprendizaje Automático",
+      "automation": "Automatización"
+    }
+  },
+  "contact": {
+    "title": "Ponte en Contacto",
+    "subtitle": "Hablemos sobre tu transformación con IA",
+    "hero": {
+      "subtitle": "Comienza Hoy",
+      "title": "Construyamos tu Solución de IA",
+      "description": "Agenda una consulta pagada para discutir tus necesidades. Entrega de MVP en 2 semanas por $2-3k. La tarifa de consulta se aplica al costo del proyecto.",
+      "badge1": "Disponible para Inicio Inmediato",
+      "badge2": "Respuesta en 24 horas"
+    },
+    "form": {
+      "title": "Solicitar Consulta",
+      "description": "Completa este formulario para agendar tu consulta pagada. Discutiremos tu proyecto y crearemos una propuesta personalizada.",
+      "labels": {
+        "name": "Nombre",
+        "email": "Correo",
+        "company": "Empresa",
+        "companyOptional": "(opcional)",
+        "service": "Servicio de Interés",
+        "budget": "Rango de Presupuesto",
+        "timeline": "Plazo",
+        "message": "Mensaje"
+      },
+      "placeholders": {
+        "fullName": "Tu nombre completo",
+        "email": "tu@correo.com",
+        "companyName": "El nombre de tu empresa",
+        "selectService": "Selecciona un servicio",
+        "selectBudget": "Selecciona presupuesto",
+        "selectTimeline": "Selecciona plazo",
+        "message": "Cuéntame sobre los objetivos de tu proyecto, desafíos actuales y cómo se ve el éxito para ti..."
+      },
+      "submit": "Agendar Consulta Pagada",
+      "consultationNote": "La tarifa de consulta se acreditará hacia el costo de tu proyecto",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado con éxito!",
+      "error": "Error al enviar el mensaje. Por favor intenta de nuevo.",
+      "errors": {
+        "name": "Falta tu nombre",
+        "email": "Email no válido",
+        "message": "Cuéntame algo"
+      },
+      "successSubtext": "Te respondo en menos de 24 horas.",
+      "opening": "Abriendo tu app de correo…",
+      "openingSubtext": "Tu mensaje está listo para enviarse en tu cliente de correo. Si no se abrió nada, escríbeme directamente:",
+      "directEmail": "ingbmluisgomez@gmail.com"
+    },
+    "services": {
+      "aiConsulting": "Consultoría y Estrategia de IA",
+      "computerVision": "Desarrollo de Visión por Computadora",
+      "machineLearning": "Soluciones de Aprendizaje Automático",
+      "medicalAI": "Aplicaciones de IA Médica",
+      "nlp": "Procesamiento de Lenguaje Natural",
+      "aiWorkflow": "Automatización de Flujos de Trabajo con IA",
+      "customTraining": "Entrenamiento de Modelos de IA Personalizados",
+      "mvpDevelopment": "Desarrollo Rápido de MVP",
+      "other": "Otro (por favor especifica)"
+    },
+    "budgetRanges": {
+      "under3k": "Menos de $3,000 (alcance MVP)",
+      "3kTo10k": "$3,000 - $10,000",
+      "10kTo25k": "$10,000 - $25,000",
+      "25kTo50k": "$25,000 - $50,000",
+      "over50k": "$50,000+"
+    },
+    "timelines": {
+      "immediate": "Inicio inmediato (esta semana)",
+      "2weeks": "Sprint MVP de 2 semanas",
+      "1month": "Dentro de 1 mes",
+      "1to3months": "1-3 meses",
+      "over3months": "3+ meses"
+    },
+    "methods": {
+      "email": {
+        "title": "Correo",
+        "description": "Comunicación directa",
+        "responseTime": "< 24 horas"
+      },
+      "phone": {
+        "title": "Teléfono",
+        "description": "Consulta rápida",
+        "responseTime": "Horario laboral"
+      },
+      "linkedin": {
+        "title": "LinkedIn",
+        "description": "Red profesional",
+        "responseTime": "Activo diariamente"
+      },
+      "github": {
+        "title": "GitHub",
+        "description": "Portafolio de código",
+        "responseTime": "Código abierto"
+      }
+    },
+    "info": {
+      "title": "Ponte en Contacto",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "location": "Ubicación",
+      "availability": "Disponible para consultas en todo el mundo",
+      "locationAvailability": {
+        "title": "Ubicación y Disponibilidad",
+        "location": "Ubicación",
+        "locationValue": "México (Remoto Disponible)",
+        "timezone": "Zona Horaria",
+        "timezoneValue": "CST (UTC-6)",
+        "workingHours": "Horario de Trabajo",
+        "workingHoursValue": "9 AM - 6 PM CST",
+        "responseTime": "Tiempo de Respuesta",
+        "responseTimeValue": "En 24 horas"
+      },
+      "portfolio": {
+        "title": "Portafolio y Proyectos",
+        "description": "Visita mi sitio web de portafolio para ver proyectos completados y casos de estudio"
+      }
+    },
+    "nextSteps": {
+      "title": "¿Qué Sucede Después?",
+      "steps": [
+        "Revisaré tus requerimientos y responderé en 24 horas",
+        "Agendaremos una consulta pagada para discutir tus necesidades en detalle",
+        "Recibirás una propuesta personalizada con cronograma e inversión",
+        "Al aprobar, comenzamos tu sprint MVP de 2 semanas inmediatamente"
+      ],
+      "consultationFee": "Tarifa de consulta: $150 (Se aplica al costo del proyecto cuando procedes)"
+    },
+    "cta": {
+      "title": "¿Listo para Transformar tu Negocio con IA?",
+      "description": "No esperes para aprovechar el poder de la IA. Con nuestra entrega de MVP en 2 semanas, puedes comenzar a ver resultados más rápido de lo que piensas.",
+      "emailButton": "Envíame un Correo Ahora",
+      "callButton": "Llamar Directamente",
+      "quote": "\"El mejor momento para implementar IA fue ayer. El segundo mejor momento es ahora.\""
+    }
+  },
+  "chat": {
+    "messages": {
+      "initial": "¡Hola! Soy el asistente IA de Luis. Puedo ayudarte a conocer sus servicios de consultoría en IA. ¿Qué te gustaría saber?",
+      "demoResponse": "¡Gracias por tu pregunta! Esta es una respuesta de demostración. Luis se especializa en consultoría estratégica de IA, implementación de aprendizaje automático y soluciones de IA personalizadas. ¿Te gustaría agendar una consulta?"
+    },
+    "assistant": {
+      "name": "Asistente IA de Luis",
+      "status": "En línea",
+      "avatar": "IA"
+    },
+    "typingIndicator": "Escribiendo...",
+    "placeholder": "Pregunta sobre consultoría en IA...",
+    "sendButton": "Enviar",
+    "ariaLabels": {
+      "close": "Cerrar chat",
+      "open": "Abrir chat"
+    }
+  },
+  "footer": {
+    "brand": {
+      "name": "Portafolio Real",
+      "tagline": "Soluciones de IA de Lujo",
+      "description": "Donde la elegancia contemporánea se encuentra con la sofisticación atemporal en inteligencia artificial y consultoría estratégica."
+    },
+    "sections": {
+      "services": "Servicios",
+      "gallery": "Galería",
+      "resources": "Recursos"
+    },
+    "links": {
+      "royalStrategy": "Estrategia Real",
+      "aiExcellence": "Excelencia en IA",
+      "visionSystems": "Sistemas de Visión",
+      "naturalIntelligence": "Inteligencia Natural",
+      "medicalInnovations": "Innovaciones Médicas",
+      "businessIntelligence": "Inteligencia de Negocios",
+      "automationLuxury": "Automatización de Lujo",
+      "researchExcellence": "Excelencia en Investigación",
+      "royalAssessment": "Evaluación Real",
+      "caseStudies": "Casos de Estudio",
+      "royalBlog": "Blog Real",
+      "whitepapers": "Documentos Técnicos",
+      "privacyPolicy": "Política de Privacidad",
+      "termsOfService": "Términos de Servicio",
+      "regalExcellence": "excelencia real"
+    },
+    "copyright": "© 2024 Portafolio Real. Creado con excelencia real.",
+    "quickLinks": "Enlaces Rápidos",
+    "connect": "Conectar",
+    "rights": "Todos los derechos reservados",
+    "tagline": "Transformando negocios con inteligencia artificial",
+    "backToTop": "Volver arriba ↑"
+  },
+  "common": {
+    "learnMore": "Saber Más",
+    "getStarted": "Comenzar",
+    "viewAll": "Ver Todo",
+    "close": "Cerrar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "scrollToTop": "Subir al inicio"
+  }
+}
