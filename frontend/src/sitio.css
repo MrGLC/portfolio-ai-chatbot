@@ -13,7 +13,8 @@ body{margin:0;background:var(--bg);color:var(--txt);font:16.5px/1.6 var(--sans);
 body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px) 0 0/100% 32px,linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px) 0 0/32px 100%;z-index:-1}
 a{color:var(--acc)}
 code{font:.92em var(--mono);color:#f3d49c}
-a:focus-visible,button:focus-visible,[role=img]:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+/* :is() sube la especificidad: si no, el all:unset de .lang y .steps borra el anillo de foco */
+:is(a,button,[role=img]):focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .lbl{font:600 11.5px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
 .lbl small{color:var(--faint);letter-spacing:.06em;font-weight:400;text-transform:none;margin-left:8px}
