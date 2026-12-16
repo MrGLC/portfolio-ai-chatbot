@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "titulo": "Luis Gómez · Agentes de IA que se pueden operar",
+    "descripcion": "Diseño, construyo y opero agentes de IA con pruebas, topes de gasto y una persona que aprueba lo crítico. Casos, método, servicios y contacto."
+  },
+  "marca": "expediente",
+  "nav": {
+    "etiqueta": "Secciones",
+    "casos": "Casos",
+    "metodo": "Método",
+    "servicios": "Servicios",
+    "contratacion": "Contratación",
+    "contacto": "Contacto"
+  },
+  "idioma": "Idioma",
+  "demo": "Demo en vivo ↗",
+  "entrada": {
+    "kicker": "Luis Gómez · Ingeniería de IA aplicada",
+    "h1": "Agentes de IA que se pueden <em>operar</em>, no solo demostrar.",
+    "sub": "Diseño, construyo y opero agentes para empresas: con pruebas, topes de gasto y una persona que aprueba lo crítico. Remoto, en horario de EE. UU., en español o inglés.",
+    "sub_equipo": "Ingeniero de IA aplicada, disponible para un puesto remoto de AI Engineer. Abajo está la prueba: un sistema propio de agentes con frenos y un demo que puedes abrir ahora.",
+    "cta1": "Cuéntame qué quieres automatizar",
+    "cta1_equipo": "Lo que necesitas para contratarme",
+    "cta2": "Ver casos",
+    "cambio": "¿Contratas para tu equipo? Ver la versión para reclutadores →",
+    "cambio_equipo": "¿Buscas consultoría para tu empresa? Ver la versión para empresas →"
+  },
+  "video": {
+    "k": "Bienvenida · 60 s",
+    "cap": "Subtítulos en inglés dentro del video · no se reproduce solo",
+    "h": "Un agente califica un lead, una persona lo aprueba y el CRM recibe un webhook firmado.",
+    "demo": "Abrir el demo en vivo ↗",
+    "alt": "Video de 60 segundos del demo de calificación de leads"
+  },
+  "rapida": {
+    "k": "Si tienes 30 segundos",
+    "lead": "Cada una con su fuente. Si una cifra no tiene fuente y fecha, no está en este sitio.",
+    "filtro": "Cada push de mis agentes pasa por un filtro automático de tres etapas: reglas duras, un juez LLM que falla cerrado y una autoaprobación acotada que nunca cubre <code>main</code>.",
+    "filtroFuente": "Agent HQ · proyecto propio",
+    "persona": "Producción, escrituras externas, secretos, permisos y costo los decide siempre una persona.",
+    "personaFuente": "Agent HQ · proyecto propio",
+    "springer": "Capítulo de libro publicado en Springer (2023) sobre redes neuronales convolucionales.",
+    "springerFuente": "DOI 10.1007/978-3-031-46933-6_6"
+  },
+  "casos": {
+    "k": "Casos",
+    "h": "Tres expedientes, el mismo formato",
+    "lead": "Problema, decisión, resultado y evidencia.",
+    "l": { "p": "Problema", "d": "Decisión", "r": "Resultado", "e": "Evidencia" },
+    "agentHq": {
+      "tag": "Caso estrella · sistema propio",
+      "t": "Agent HQ",
+      "one": "Una flota de agentes de código con frenos escritos.",
+      "p": "Agentes de código trabajando en más de 5 repositorios: nadie puede revisar cada cambio a mano, y no todos los cambios pesan lo mismo.",
+      "d": "Un filtro de aprobación de tres etapas; lo crítico siempre lo decide una persona. Enrutamiento de modelo por rol y topes de gasto diarios con reportes.",
+      "r": "Guardia de política git sobre los comandos de los agentes, autodespliegue con puerta de pruebas y reversa automática, aprobación desde el teléfono y una suite de unas 700 pruebas (noviembre de 2026)."
+    },
+    "leads": {
+      "tag": "Demo en vivo",
+      "t": "Calificador de leads",
+      "one": "Un agente con aprobación humana antes de enviar nada.",
+      "p": "Llega un lead y alguien tiene que decidir si vale la pena, qué responderle y cuándo darle seguimiento.",
+      "d": "Un agente califica y redacta; si el lead es caliente, una persona aprueba antes de enviar. El CRM recibe un webhook firmado (HMAC) e idempotente.",
+      "r": "Cada corrida muestra su traza, su tiempo y el costo del modelo. Los seguimientos están simulados: no sale ningún correo del servidor.",
+      "demo": "Demo en vivo ↗",
+      "codigo": "código ↗"
+    },
+    "investigacion": {
+      "tag": "Investigación",
+      "t": "Visión por computadora",
+      "one": "De dónde viene el rigor: medir antes de afirmar.",
+      "p": "Clasificar imágenes con redes neuronales y saber cuándo el modelo se equivoca.",
+      "d": "Redes neuronales convolucionales, evaluadas con un método publicable.",
+      "r": "Capítulo de libro publicado en Springer (2023). Ingeniería Biomédica en la UACH, 2019–2023.",
+      "doi": "DOI 10.1007/978-3-031-46933-6_6"
+    }
+  },
+  "metodo": {
+    "k": "Método",
+    "h": "Del flujo en bruto al sistema tallado",
+    "lead": "Cinco pasos. Los agentes proponen; lo crítico lo aprueba una persona.",
+    "pasos": {
+      "entender": { "t": "Entender", "p": "Un flujo real y una página con el problema, qué es «terminado» y qué no se va a hacer." },
+      "medir": { "t": "Medir primero", "p": "Casos reales para evaluar al agente antes de construirlo." },
+      "construir": { "t": "Construir", "p": "Herramientas, topes de gasto y trazas desde el primer día." },
+      "revisar": { "t": "Revisar", "p": "Pruebas y aprobación registrada en cada cambio." },
+      "operar": { "t": "Operar", "p": "Despliegue con reversa y un informe de qué falló." }
+    },
+    "joya": {
+      "caja": "Pieza · la joya",
+      "paso": "Paso {{n}}/5 · {{t}}",
+      "alt": "Una piedra que se talla un poco más en cada paso del método",
+      "pista": "Elige un paso: la piedra se talla con el método",
+      "pistaArrastre": "Elige un paso: la piedra se talla con el método · arrástrala"
+    }
+  },
+  "servicios": {
+    "k": "Servicios",
+    "h": "Tres formas de trabajar juntos",
+    "lead": "Para equipos que quieren IA en producción y no tienen quién la construya y la opere. Lo mismo que hago con mis agentes, aplicado a tu flujo.",
+    "diagnostico": { "t": "Diagnóstico", "d": "1 semana", "p": "Reviso un flujo real y te digo qué automatizar primero, qué no, cuánto costaría operarlo y cómo vamos a medir si funciona." },
+    "sprint": { "t": "Sprint de entrega", "d": "2 a 4 semanas · alcance fijo", "p": "Un agente con herramientas, evaluación, topes de gasto y despliegue con reversa, en tu entorno." },
+    "operacion": { "t": "Operación", "d": "mensual", "p": "Monitoreo, mejoras y un informe de qué falló y qué se corrigió." },
+    "pie": "Precio por alcance, por escrito antes de empezar."
+  },
+  "contratacion": {
+    "k": "Para equipos de contratación",
+    "h": "Lo que preguntas primero",
+    "lead": "Si llegaste por una vacante de AI Engineer, esto es lo práctico. Lo demás lo confirmo por escrito.",
+    "rol": { "k": "Rol", "v": "AI Engineer · agentes, herramientas y datos" },
+    "modalidad": { "k": "Modalidad", "v": "Remoto, en horario de EE. UU." },
+    "idiomas": { "k": "Idiomas", "v": "Español nativo · inglés C1 de uso diario" },
+    "formacion": { "k": "Formación", "v": "Ingeniería Biomédica, UACH, 2019–2023" }
+  },
+  "contacto": {
+    "k": "Contacto",
+    "h": "Cuéntame el flujo que quieres automatizar.",
+    "lead": "Sin formulario. Escríbeme y respondo yo.",
+    "correo": "Escribir un correo",
+    "github": "Escríbeme en GitHub ↗"
+  },
+  "pie": "© 2026 Luis Gómez · luisgomez.app"
+}
