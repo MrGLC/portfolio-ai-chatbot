@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { CORREO, DEMO, GITHUB, contacto } from '../content/enlaces';
+import { CORREO, DEMO, GITHUB } from '../content/enlaces';
 import { publicable } from '../content/hechos';
 
 /** Filas de contratación con el hecho que las respalda. Experiencia, contrato, aviso y CV entran al confirmarse. */
@@ -37,14 +37,12 @@ export function ContratacionContacto() {
           <h2>{t('contacto.h')}</h2>
           <p className="lead">{t('contacto.lead')}</p>
           <div className="ctas">
-            <a className="btn p" href={contacto()} {...(CORREO ? {} : { target: '_blank', rel: 'noopener' })}>
-              {CORREO ? t('contacto.correo') : t('contacto.github')}
+            <a className="btn p" href={`mailto:${CORREO}`}>
+              {t('contacto.correo')}
             </a>
-            {CORREO && (
-              <a className="btn s" href={GITHUB} target="_blank" rel="noopener">
-                GitHub ↗
-              </a>
-            )}
+            <a className="btn s" href={GITHUB} target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
             <a className="btn s" href={DEMO} target="_blank" rel="noopener">
               {t('demo')}
             </a>

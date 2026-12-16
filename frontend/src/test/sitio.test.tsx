@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, render, screen, within } from '@testing-library/react';
 import i18n from '../i18n/config';
 import App from '../App';
-import { CODIGO_DEMO, DEMO, GITHUB, contacto } from '../content/enlaces';
+import { CODIGO_DEMO, CORREO, DEMO, GITHUB } from '../content/enlaces';
 
 function abrir(busqueda = '', idioma = 'es') {
   window.history.replaceState(null, '', `/${busqueda}`);
@@ -55,10 +55,11 @@ describe('sitio B', () => {
     expect(document.title).toBe('Luis Gómez · AI agents you can operate');
   });
 
-  it('contacto: sin correo público apunta a GitHub; con correo, mailto', () => {
+  it('contacto: mailto al correo público; GitHub queda aparte', () => {
     abrir();
-    expect(screen.getByRole('link', { name: /Escríbeme en GitHub/ })).toHaveAttribute('href', GITHUB);
-    expect(contacto('luis@ejemplo.test')).toBe('mailto:luis@ejemplo.test');
+    expect(screen.getByRole('link', { name: 'Escribir un correo' })).toHaveAttribute('href', `mailto:${CORREO}`);
+    expect(CORREO).toBe('ingbmluisgomez@gmail.com');
+    expect(screen.getByRole('link', { name: 'GitHub ↗' })).toHaveAttribute('href', GITHUB);
   });
 
   it('el método talla la joya paso a paso; en móvil es una imagen fija', () => {
