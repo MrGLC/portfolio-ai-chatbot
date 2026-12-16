@@ -1,0 +1,28 @@
+# VPS overlay: Caddy is the only container that publishes ports (80, 443).
+# It replaces the Traefik/Coolify proxy that went away with the old VPS.
+# For now only the frontend is deployed (--no-deps leaves backend and redis down):
+#   SITE_DOMAIN=example.com scripts/deploy.sh
+services:
+  # Built and pushed by scripts/build-image.sh; the VPS only pulls it.
+  frontend:
+    image: ${FRONTEND_IMAGE:-ghcr.io/mrglc/portfolio-ai-chatbot-frontend}:${GIT_COMMIT:?set GIT_COMMIT to the commit to deploy (scripts/deploy.sh does it)}
+
+  caddy:
+    image: caddy:2.10.2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      - SITE_DOMAIN=${SITE_DOMAIN:?set SITE_DOMAIN to the public domain, without www}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
+
+volumes:
+  caddy_data:
+  caddy_config:
