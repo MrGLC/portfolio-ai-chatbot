@@ -116,8 +116,7 @@
     "k": "Contact",
     "h": "Tell me the workflow you want to automate.",
     "lead": "No form. Write to me and I reply myself.",
-    "correo": "Send an email",
-    "github": "Message me on GitHub ↗"
+    "correo": "Send an email"
   },
   "pie": "© 2026 Luis Gómez · luisgomez.app"
 }
