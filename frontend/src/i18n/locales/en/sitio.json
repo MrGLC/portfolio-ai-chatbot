@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "titulo": "Luis Gómez · AI agents you can operate",
+    "descripcion": "I design, build and run AI agents with tests, spend caps and a person who approves what is critical. Case studies, method, services and contact."
+  },
+  "marca": "case files",
+  "nav": {
+    "etiqueta": "Sections",
+    "casos": "Case studies",
+    "metodo": "Method",
+    "servicios": "Services",
+    "contratacion": "Hiring",
+    "contacto": "Contact"
+  },
+  "idioma": "Language",
+  "demo": "Live demo ↗",
+  "entrada": {
+    "kicker": "Luis Gómez · Applied AI engineering",
+    "h1": "AI agents you can <em>operate</em>, not just demo.",
+    "sub": "I design, build and run agents for companies: with tests, spend caps and a person who approves what is critical. Remote, on US hours, in English or Spanish.",
+    "sub_equipo": "Applied AI engineer, open to a remote AI Engineer role. The proof is below: my own agent system with brakes, and a demo you can open right now.",
+    "cta1": "Tell me what you want to automate",
+    "cta1_equipo": "What you need to hire me",
+    "cta2": "See case studies",
+    "cambio": "Hiring for your team? See the recruiter version →",
+    "cambio_equipo": "Looking for consulting? See the company version →"
+  },
+  "video": {
+    "k": "Welcome · 60 s",
+    "cap": "English subtitles burned in · does not autoplay",
+    "h": "An agent qualifies a lead, a person approves it and the CRM gets a signed webhook.",
+    "demo": "Open the live demo ↗",
+    "alt": "60-second video of the lead qualification demo"
+  },
+  "rapida": {
+    "k": "If you have 30 seconds",
+    "lead": "Each one with its source. If a number has no source and date, it is not on this site.",
+    "filtro": "Every push from my agents goes through a three-stage automatic filter: hard rules, an LLM judge that fails closed and a bounded auto-approval that never covers <code>main</code>.",
+    "filtroFuente": "Agent HQ · own project",
+    "persona": "Production, external writes, secrets, permissions and cost are always decided by a person.",
+    "personaFuente": "Agent HQ · own project",
+    "springer": "Book chapter published by Springer (2023) on convolutional neural networks.",
+    "springerFuente": "DOI 10.1007/978-3-031-46933-6_6"
+  },
+  "casos": {
+    "k": "Case studies",
+    "h": "Three files, one format",
+    "lead": "Problem, decision, result and evidence.",
+    "l": { "p": "Problem", "d": "Decision", "r": "Result", "e": "Evidence" },
+    "agentHq": {
+      "tag": "Flagship · own system",
+      "t": "Agent HQ",
+      "one": "A fleet of coding agents with written brakes.",
+      "p": "Coding agents working across more than 5 repositories: nobody can review every change by hand, and not every change carries the same risk.",
+      "d": "A three-stage approval filter; what is critical is always decided by a person. Per-role model routing and daily spend caps with reports.",
+      "r": "A git policy guard over agent commands, self-deploy with a test gate and automatic rollback, approval from the phone and a suite of about 700 tests (November 2026)."
+    },
+    "leads": {
+      "tag": "Live demo",
+      "t": "Lead qualifier",
+      "one": "An agent with human approval before anything is sent.",
+      "p": "A lead arrives and someone has to decide whether it is worth it, what to reply and when to follow up.",
+      "d": "An agent qualifies and drafts; for a hot lead a person approves before sending. The CRM receives a signed (HMAC), idempotent webhook.",
+      "r": "Every run shows its trace, its time and the model cost. Follow-ups are simulated: no email leaves the server.",
+      "demo": "Live demo ↗",
+      "codigo": "code ↗"
+    },
+    "investigacion": {
+      "tag": "Research",
+      "t": "Computer vision",
+      "one": "Where the rigor comes from: measure before you claim.",
+      "p": "Classifying images with neural networks, and knowing when the model is wrong.",
+      "d": "Convolutional neural networks, evaluated with a publishable method.",
+      "r": "Book chapter published by Springer (2023). Biomedical Engineering at UACH, 2019–2023.",
+      "doi": "DOI 10.1007/978-3-031-46933-6_6"
+    }
+  },
+  "metodo": {
+    "k": "Method",
+    "h": "From a raw workflow to a cut system",
+    "lead": "Five steps. Agents propose; a person approves what is critical.",
+    "pasos": {
+      "entender": { "t": "Understand", "p": "One real workflow and a page with the problem, what \"done\" means and what will not be done." },
+      "medir": { "t": "Measure first", "p": "Real cases to evaluate the agent before building it." },
+      "construir": { "t": "Build", "p": "Tools, spend caps and traces from day one." },
+      "revisar": { "t": "Review", "p": "Tests and a recorded approval on every change." },
+      "operar": { "t": "Operate", "p": "Deployment with rollback and a report on what failed." }
+    },
+    "joya": {
+      "caja": "Piece · the gem",
+      "paso": "Step {{n}}/5 · {{t}}",
+      "alt": "A stone that is cut a little more at each step of the method",
+      "pista": "Pick a step: the method cuts the stone",
+      "pistaArrastre": "Pick a step: the method cuts the stone · drag it"
+    }
+  },
+  "servicios": {
+    "k": "Services",
+    "h": "Three ways to work together",
+    "lead": "For teams that want AI in production and have nobody to build and run it. What I do with my own agents, applied to your workflow.",
+    "diagnostico": { "t": "Assessment", "d": "1 week", "p": "I review one real workflow and tell you what to automate first, what not to, what it would cost to run and how we will measure it." },
+    "sprint": { "t": "Delivery sprint", "d": "2 to 4 weeks · fixed scope", "p": "One agent with tools, evaluation, spend caps and deployment with rollback, in your environment." },
+    "operacion": { "t": "Operations", "d": "monthly", "p": "Monitoring, improvements and a report on what failed and what was fixed." },
+    "pie": "Priced by scope, in writing before we start."
+  },
+  "contratacion": {
+    "k": "For hiring teams",
+    "h": "What you ask first",
+    "lead": "If you came from an AI Engineer opening, here are the practical details. Anything else I confirm in writing.",
+    "rol": { "k": "Role", "v": "AI Engineer · agents, tools and data" },
+    "modalidad": { "k": "Setup", "v": "Remote, on US hours" },
+    "idiomas": { "k": "Languages", "v": "Native Spanish · C1 English, used daily" },
+    "formacion": { "k": "Education", "v": "Biomedical Engineering, UACH, 2019–2023" }
+  },
+  "contacto": {
+    "k": "Contact",
+    "h": "Tell me the workflow you want to automate.",
+    "lead": "No form. Write to me and I reply myself.",
+    "correo": "Send an email",
+    "github": "Message me on GitHub ↗"
+  },
+  "pie": "© 2026 Luis Gómez · luisgomez.app"
+}
