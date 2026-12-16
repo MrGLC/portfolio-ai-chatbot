@@ -27,3 +27,6 @@ class MockObserver {
 }
 (globalThis as never as Record<string, unknown>).IntersectionObserver = MockObserver;
 (globalThis as never as Record<string, unknown>).ResizeObserver = MockObserver;
+
+// jsdom lacks scrollIntoView (chat scrolls to the last message)
+Element.prototype.scrollIntoView = vi.fn();
