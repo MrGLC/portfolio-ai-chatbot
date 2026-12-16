@@ -1,0 +1,50 @@
+[
+  {
+    "id": "formacion",
+    "es": "Ingeniería Biomédica en la Universidad Autónoma de Chihuahua (UACH), 2019–2023.",
+    "en": "Biomedical Engineering at the Autonomous University of Chihuahua (UACH), 2019–2023.",
+    "fuente": "CV (rev. 2026-11)",
+    "fecha": "2026-12-02",
+    "estado": "confirmado"
+  },
+  {
+    "id": "springer",
+    "es": "Capítulo de libro publicado en Springer (2023) sobre redes neuronales convolucionales para clasificar enfermedades torácicas. DOI: 10.1007/978-3-031-46933-6_6.",
+    "en": "Book chapter published by Springer (2023) on convolutional neural networks for classifying thoracic diseases. DOI: 10.1007/978-3-031-46933-6_6.",
+    "fuente": "https://doi.org/10.1007/978-3-031-46933-6_6",
+    "fecha": "2026-12-02",
+    "estado": "confirmado"
+  },
+  {
+    "id": "agent-hq-plataforma",
+    "es": "Agent HQ (proyecto propio): plataforma autoalojada que programa y supervisa agentes de IA de código (builders, analistas, revisores, PM) en más de 5 repositorios, con enrutamiento de modelo por rol, topes de gasto diarios y reportes de gasto.",
+    "en": "Agent HQ (own project): a self-hosted platform that schedules and supervises AI coding agents (builders, analysts, reviewers, PM) across more than 5 repositories, with per-role model routing, daily spend caps and spend reports.",
+    "fuente": "CV (rev. 2026-11); proyecto propio",
+    "fecha": "2026-12-02",
+    "estado": "confirmado"
+  },
+  {
+    "id": "agent-hq-filtro",
+    "es": "Agent HQ: cada push de un agente pasa por un filtro automático de aprobación de tres etapas (reglas duras, un juez LLM que falla cerrado y una autoaprobación acotada que nunca cubre main). Producción, escrituras externas, secretos, permisos y costo los decide siempre una persona.",
+    "en": "Agent HQ: every agent push goes through a three-stage automatic approval filter (hard rules, an LLM judge that fails closed, and a bounded auto-approval that never covers main). Production, external writes, secrets, permissions and cost are always decided by a person.",
+    "fuente": "CV (rev. 2026-11); 10-caso-agent-hq.md; 00-plan-maestro.md §1",
+    "fecha": "2026-12-02",
+    "estado": "confirmado"
+  },
+  {
+    "id": "agent-hq-operacion",
+    "es": "Agent HQ: guardia de política git sobre los comandos de los agentes, autodespliegue con puerta de pruebas y reversa automática, interfaz móvil de aprobación y una suite de unas 700 pruebas (noviembre de 2026).",
+    "en": "Agent HQ: a git policy guard over agent commands, self-deploy with a test gate and automatic rollback, a mobile approval interface and a suite of about 700 tests (November 2026).",
+    "fuente": "CV (rev. 2026-11); handoffs de Agent HQ 06-nov y 22-nov",
+    "fecha": "2026-11-22",
+    "estado": "confirmado"
+  },
+  {
+    "id": "idiomas",
+    "es": "Trabajo remoto en zonas horarias de EE. UU. Español nativo; inglés C1 de uso diario.",
+    "en": "Remote work on US time zones. Native Spanish; C1 English, used daily.",
+    "fuente": "CV (rev. 2026-11)",
+    "fecha": "2026-12-02",
+    "estado": "confirmado"
+  }
+]
