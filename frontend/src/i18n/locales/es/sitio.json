@@ -116,8 +116,7 @@
     "k": "Contacto",
     "h": "Cuéntame el flujo que quieres automatizar.",
     "lead": "Sin formulario. Escríbeme y respondo yo.",
-    "correo": "Escribir un correo",
-    "github": "Escríbeme en GitHub ↗"
+    "correo": "Escribir un correo"
   },
   "pie": "© 2026 Luis Gómez · luisgomez.app"
 }
