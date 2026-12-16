@@ -43,7 +43,7 @@ export function Entrada({ equipo }: { equipo: boolean }) {
             </span>
             <span>{t('video.cap')}</span>
           </div>
-          {/* Sin autoplay y con preload=metadata: la portada no espera al video. En pantalla angosta, 720p (1.8 MB en vez de 11.5). */}
+          {/* Sin autoplay y con preload=metadata: la portada no espera al video. En pantalla angosta, 720p (3.1 MB en vez de 11.9). */}
           <video controls preload="metadata" playsInline poster="/media/demo-poster.webp" aria-label={t('video.alt')}>
             <source media="(max-width: 980px)" src="/media/demo-lead-qualifier-720.mp4" type="video/mp4" />
             <source src="/media/demo-lead-qualifier.mp4" type="video/mp4" />

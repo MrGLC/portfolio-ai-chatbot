@@ -28,10 +28,10 @@
   },
   "video": {
     "k": "Bienvenida · 60 s",
-    "cap": "Subtítulos en inglés dentro del video · no se reproduce solo",
-    "h": "Un agente califica un lead, una persona lo aprueba y el CRM recibe un webhook firmado.",
+    "cap": "Con sonido · subtítulos en inglés dentro del video · no se reproduce solo",
+    "h": "Me presento, cuento Polo AI y cómo trabajo con Claude Code, y muestro el demo: un agente califica un lead, una persona lo aprueba y el CRM recibe un webhook firmado.",
     "demo": "Abrir el demo en vivo ↗",
-    "alt": "Video de 60 segundos del demo de calificación de leads"
+    "alt": "Video de 60 segundos con sonido: Luis se presenta, habla de Polo AI y de Claude Code y muestra el demo de calificación de leads"
   },
   "rapida": {
     "k": "Si tienes 30 segundos",

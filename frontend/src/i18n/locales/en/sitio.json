@@ -28,10 +28,10 @@
   },
   "video": {
     "k": "Welcome · 60 s",
-    "cap": "English subtitles burned in · does not autoplay",
-    "h": "An agent qualifies a lead, a person approves it and the CRM gets a signed webhook.",
+    "cap": "With sound · English subtitles burned in · does not autoplay",
+    "h": "I introduce myself, talk about Polo AI and how I work with Claude Code, then show the demo: an agent qualifies a lead, a person approves it and the CRM gets a signed webhook.",
     "demo": "Open the live demo ↗",
-    "alt": "60-second video of the lead qualification demo"
+    "alt": "60-second video with sound: Luis introduces himself, talks about Polo AI and Claude Code and shows the lead qualification demo"
   },
   "rapida": {
     "k": "If you have 30 seconds",
