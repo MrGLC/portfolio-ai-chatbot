@@ -28,7 +28,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/barrido.mjs dist",
+    "build": "tsc --noEmit && vite build && node scripts/html-en.mjs dist && node scripts/barrido.mjs dist",
     "preview": "vite preview",
     "test": "vitest run"
   }

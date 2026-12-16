@@ -13,6 +13,9 @@ export default function App() {
   const equipo = new URLSearchParams(window.location.search).get('para') === 'equipo';
   return (
     <>
+      <a className="skip" href="#top">
+        {t('saltar')}
+      </a>
       <Cabecera />
       <main id="top">
         <Entrada equipo={equipo} />

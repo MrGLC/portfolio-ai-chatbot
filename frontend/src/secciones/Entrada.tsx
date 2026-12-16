@@ -43,8 +43,9 @@ export function Entrada({ equipo }: { equipo: boolean }) {
             </span>
             <span>{t('video.cap')}</span>
           </div>
-          {/* Sin autoplay y con preload=metadata: la portada no espera a los 11 MB del video. */}
+          {/* Sin autoplay y con preload=metadata: la portada no espera al video. En pantalla angosta, 720p (1.8 MB en vez de 11.5). */}
           <video controls preload="metadata" playsInline poster="/media/demo-poster.webp" aria-label={t('video.alt')}>
+            <source media="(max-width: 980px)" src="/media/demo-lead-qualifier-720.mp4" type="video/mp4" />
             <source src="/media/demo-lead-qualifier.mp4" type="video/mp4" />
           </video>
           <div className="pf">
@@ -57,7 +58,7 @@ export function Entrada({ equipo }: { equipo: boolean }) {
       </div>
       {lineas.length > 0 && (
         <div className="wrap one">
-          <div className="panel fast" aria-labelledby="fh">
+          <div className="panel fast" role="region" aria-labelledby="fh">
             <div className="ph">
               <span className="lbl" id="fh">
                 {t('rapida.k')}
