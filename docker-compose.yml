@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   redis:
     image: redis:7-alpine
@@ -40,15 +38,17 @@ services:
     ports:
       - "3000:3000"
     environment:
-      - REACT_APP_API_URL=http://localhost:8000
-      - REACT_APP_CHATBOT_API_URL=http://localhost:5002
-      - REACT_APP_WS_URL=ws://localhost:5002
+      # The browser calls the published backend port; Vite's /api proxy targets localhost inside this container.
+      - VITE_API_URL=http://localhost:8000
+      # Nothing listens on 5002 in this stack: setting VITE_CHATBOT_API_URL turns off the /api/chatbot/demo fallback.
+      # - VITE_CHATBOT_API_URL=http://localhost:5002
+      # - VITE_WS_URL=ws://localhost:5002
     depends_on:
       - backend
     volumes:
       - ./frontend:/app
       - /app/node_modules
-    command: npm start
+    command: npm run dev -- --host 0.0.0.0 --port 3000
     networks:
       - portfolio_network
 
