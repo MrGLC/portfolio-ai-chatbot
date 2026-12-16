@@ -2,19 +2,10 @@ import { useEffect, useState } from 'react';
 
 export interface PerfProfile {
   tier: 'full' | 'lite';
-  dpr: [number, number];
-  particleScale: number;
-  animate: boolean;
 }
 
 export function getPerfProfile(width: number, reducedMotion: boolean): PerfProfile {
-  const lite = width < 768 || reducedMotion;
-  return {
-    tier: lite ? 'lite' : 'full',
-    dpr: lite ? [1, 1.5] : [1, 2],
-    particleScale: lite ? 0.25 : 1,
-    animate: !reducedMotion,
-  };
+  return { tier: width < 768 || reducedMotion ? 'lite' : 'full' };
 }
 
 export function usePerfProfile(): PerfProfile {

@@ -35,11 +35,16 @@ i18n
     },
   });
 
-// lang, título y descripción del documento siguen al idioma activo.
+// lang, título, descripción y canonical del documento siguen al idioma activo.
+// Con ?lang= el canonical apunta a sí mismo (lo que pide hreflang); sin él, `/` es el x-default.
 const sincronizar = (idioma: string) => {
   document.documentElement.lang = idioma.slice(0, 2);
   document.title = i18n.t('meta.titulo');
   document.querySelector('meta[name="description"]')?.setAttribute('content', i18n.t('meta.descripcion'));
+  const conIdioma = new URLSearchParams(window.location.search).has('lang');
+  document
+    .querySelector('link[rel="canonical"]')
+    ?.setAttribute('href', `https://luisgomez.app/${conIdioma ? `?lang=${idioma.slice(0, 2)}` : ''}`);
 };
 sincronizar(i18n.resolvedLanguage ?? 'en');
 i18n.on('languageChanged', sincronizar);

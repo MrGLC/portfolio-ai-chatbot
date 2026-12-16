@@ -19,6 +19,10 @@ describe('barrido de lo publicado', () => {
     expect(barrer([carpeta('const a={pending:null,lab:1};x="v1.2.3.4";fetch("/media/x.mp4")\n')])).toEqual([]);
   });
 
+  it('los textos y archivos públicos del repo pasan el barrido (no solo dist/ al compilar)', () => {
+    expect(barrer(['src/i18n/locales', 'public', 'index.html'])).toEqual([]);
+  });
+
   it.each([
     ['marcador-pendiente', '<span>' + 'pendi' + 'ente: correo</span>'],
     ['marcador-pendiente', 'Mockup B · do not ' + 'publish'],

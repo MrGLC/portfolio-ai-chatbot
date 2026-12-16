@@ -1,4 +1,4 @@
-import type { ShapeName } from '../components/JewelScene/chapterResolver';
+import type { ShapeName } from '../components/JewelScene/shapes';
 
 /** Un traje de la joya por paso del método: del bruto (entender) a la corona (operar). */
 export const TRAJES: ShapeName[] = ['ico', 'growth', 'knot', 'octa', 'crown'];

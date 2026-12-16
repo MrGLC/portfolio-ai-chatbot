@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { ShapeName } from './chapterResolver';
+export type ShapeName = 'ico' | 'octa' | 'sphere' | 'knot' | 'crown' | 'growth' | 'neural';
 
 /**
  * shapes — the jewel's six costumes (handoff "La joya 3D — el reparto" + our
